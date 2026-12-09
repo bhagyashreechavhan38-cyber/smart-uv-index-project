@@ -1,0 +1,452 @@
+{
+  "version": 1,
+  "name": "smart uv index project",
+  "parts": [
+    {
+      "id": "bb1",
+      "type": "breadboard-half",
+      "props": {},
+      "x": 280,
+      "y": 80,
+      "rot": 0
+    },
+    {
+      "id": "guvas12sd1",
+      "type": "guvas12sd",
+      "props": {},
+      "x": 300,
+      "y": 120,
+      "rot": 0
+    },
+    {
+      "id": "esp321",
+      "type": "esp32",
+      "props": {
+        "wifiRssi": -52,
+        "wifiSsid": "Mokxi-Lab",
+        "wifiPassword": "breadboard",
+        "wifiMac": ""
+      },
+      "x": 0,
+      "y": -80,
+      "rot": 0
+    },
+    {
+      "id": "r3",
+      "type": "resistor",
+      "props": {
+        "value": 220,
+        "power": "1/4 W"
+      },
+      "x": 820,
+      "y": 320,
+      "rot": 90
+    },
+    {
+      "id": "r4",
+      "type": "resistor",
+      "props": {
+        "value": 220,
+        "power": "1/4 W"
+      },
+      "x": 760,
+      "y": 320,
+      "rot": 90
+    },
+    {
+      "id": "r5",
+      "type": "resistor",
+      "props": {
+        "value": 220,
+        "power": "1/4 W"
+      },
+      "x": 700,
+      "y": 320,
+      "rot": 90
+    },
+    {
+      "id": "led1",
+      "type": "led",
+      "props": {
+        "color": "red"
+      },
+      "x": 720,
+      "y": 160,
+      "rot": 0
+    },
+    {
+      "id": "led2",
+      "type": "led",
+      "props": {
+        "color": "yellow"
+      },
+      "x": 780,
+      "y": 160,
+      "rot": 0
+    },
+    {
+      "id": "led3",
+      "type": "led",
+      "props": {
+        "color": "green"
+      },
+      "x": 840,
+      "y": 160,
+      "rot": 0
+    },
+    {
+      "id": "ssd13061",
+      "type": "ssd1306",
+      "props": {
+        "address": 60
+      },
+      "x": 460,
+      "y": 140,
+      "rot": 0
+    },
+    {
+      "id": "buzzer1",
+      "type": "buzzer",
+      "props": {},
+      "x": 680,
+      "y": 140,
+      "rot": 0
+    }
+  ],
+  "wires": [
+    {
+      "id": "w3",
+      "from": "guvas12sd1:OUT",
+      "to": "esp321:D34",
+      "color": "#8a5cf5",
+      "bends": [
+        {
+          "x": 380,
+          "y": 500
+        },
+        {
+          "x": -80,
+          "y": 500
+        },
+        {
+          "x": -80,
+          "y": 40
+        }
+      ]
+    },
+    {
+      "id": "w9",
+      "from": "r5:2",
+      "to": "esp321:D25",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 740,
+          "y": 540
+        },
+        {
+          "x": -80,
+          "y": 540
+        },
+        {
+          "x": -80,
+          "y": 120
+        }
+      ]
+    },
+    {
+      "id": "w10",
+      "from": "r4:2",
+      "to": "esp321:D26",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": 800,
+          "y": 520
+        },
+        {
+          "x": -120,
+          "y": 520
+        },
+        {
+          "x": -120,
+          "y": 140
+        }
+      ]
+    },
+    {
+      "id": "w11",
+      "from": "r3:2",
+      "to": "esp321:D27",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": 860,
+          "y": 560
+        },
+        {
+          "x": -200,
+          "y": 560
+        },
+        {
+          "x": -200,
+          "y": 160
+        }
+      ]
+    },
+    {
+      "id": "w13",
+      "from": "buzzer1:1",
+      "to": "esp321:D18",
+      "color": "#20b2c6",
+      "bends": [
+        {
+          "x": 700,
+          "y": 80
+        },
+        {
+          "x": 200,
+          "y": 80
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "from": "ssd13061:SDA",
+      "to": "esp321:D21",
+      "color": "#d94f9c",
+      "bends": [
+        {
+          "x": 580,
+          "y": 40
+        },
+        {
+          "x": 220,
+          "y": 40
+        }
+      ]
+    },
+    {
+      "id": "w7",
+      "from": "ssd13061:SCL",
+      "to": "esp321:D22",
+      "color": "#d94f9c",
+      "bends": [
+        {
+          "x": 560,
+          "y": 20
+        },
+        {
+          "x": 540,
+          "y": 20
+        },
+        {
+          "x": 540,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "w1",
+      "from": "guvas12sd1:VCC",
+      "to": "bb1:d3",
+      "color": "#8a5cf5",
+      "bends": [
+        {
+          "x": 340,
+          "y": 300
+        }
+      ]
+    },
+    {
+      "id": "w8",
+      "from": "ssd13061:VCC",
+      "to": "bb1:c3",
+      "color": "#8a5cf5",
+      "bends": [
+        {
+          "x": 540,
+          "y": 100
+        },
+        {
+          "x": 340,
+          "y": 100
+        }
+      ]
+    },
+    {
+      "id": "w14",
+      "from": "esp321:3V3",
+      "to": "bb1:b3",
+      "color": "#8a5cf5",
+      "bends": [
+        {
+          "x": 200,
+          "y": 380
+        },
+        {
+          "x": 340,
+          "y": 380
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "from": "guvas12sd1:GND",
+      "to": "bb1:bp3",
+      "color": "#7a8290",
+      "bends": [
+        {
+          "x": 360,
+          "y": 360
+        }
+      ]
+    },
+    {
+      "id": "w15",
+      "from": "ssd13061:GND",
+      "to": "bb1:bp7",
+      "color": "#7a8290",
+      "bends": [
+        {
+          "x": 520,
+          "y": 60
+        },
+        {
+          "x": 460,
+          "y": 60
+        }
+      ]
+    },
+    {
+      "id": "w16",
+      "from": "buzzer1:2",
+      "to": "bb1:bp18",
+      "color": "#7a8290",
+      "bends": [
+        {
+          "x": 720,
+          "y": 320
+        }
+      ]
+    },
+    {
+      "id": "w20",
+      "from": "bb1:bp17",
+      "to": "bb1:bp8",
+      "color": "#7a8290",
+      "bends": [
+        {
+          "x": 600,
+          "y": 420
+        }
+      ]
+    },
+    {
+      "id": "w21",
+      "from": "bb1:bp2",
+      "to": "esp321:GND",
+      "color": "#7a8290",
+      "bends": [
+        {
+          "x": 340,
+          "y": 480
+        },
+        {
+          "x": -40,
+          "y": 480
+        },
+        {
+          "x": -40,
+          "y": 220
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "from": "led2:A",
+      "to": "r4:1",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": 800,
+          "y": 260
+        }
+      ]
+    },
+    {
+      "id": "w12",
+      "from": "led3:A",
+      "to": "r3:1",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": 860,
+          "y": 260
+        }
+      ]
+    },
+    {
+      "id": "w17",
+      "from": "led1:C",
+      "to": "bb1:bp20",
+      "color": "#7a8290",
+      "bends": [
+        {
+          "x": 760,
+          "y": 320
+        }
+      ]
+    },
+    {
+      "id": "w18",
+      "from": "led2:C",
+      "to": "bb1:bp22",
+      "color": "#7a8290",
+      "bends": [
+        {
+          "x": 820,
+          "y": 320
+        }
+      ]
+    },
+    {
+      "id": "w19",
+      "from": "led3:C",
+      "to": "bb1:bp25",
+      "color": "#7a8290",
+      "bends": [
+        {
+          "x": 880,
+          "y": 320
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "from": "bb1:e23",
+      "to": "led1:A",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 740,
+          "y": 260
+        }
+      ]
+    }
+  ],
+  "projects": {
+    "*": {
+      "files": {
+        "sketch.ino": "// Mokxi.\n// This circuit has no board, so Run simulates the parts only.\n// Add a board and pick a program in its Firmware panel: the editor then shows\n// that program's source, and Run builds what you type here for that board.\n\nvoid setup() {\n  pinMode(13, OUTPUT);\n  Serial.begin(115200);\n}\n\nvoid loop() {\n  digitalWrite(13, HIGH);\n  delay(500);\n  digitalWrite(13, LOW);\n  delay(500);\n}\n"
+      },
+      "main": "sketch.ino"
+    },
+    "esp321": {
+      "files": {
+        "sketch.ino": "\n\n#include <Wire.h>\n#include <Adafruit_GFX.h>\n#include <Adafruit_SSD1306.h>\n\n// =====================================\n// SMART UV SENTINEL\n// ESP32 + GUVA-S12SD + OLED\n// 3 WARNING LEDs + BUZZER\n// =====================================\n\n// OLED SETTINGS\n#define SCREEN_WIDTH 128\n#define SCREEN_HEIGHT 64\n#define OLED_RESET -1\n#define OLED_ADDRESS 0x3C\n\nAdafruit_SSD1306 display(\n  SCREEN_WIDTH,\n  SCREEN_HEIGHT,\n  &Wire,\n  OLED_RESET\n);\n\n// ESP32 PIN CONFIGURATION\nconst int UV_SENSOR = 34;\n\nconst int RED_LED = 25;\nconst int YELLOW_LED = 26;\nconst int GREEN_LED = 27;\n\nconst int BUZZER = 18;\n\n// UV ADC DEMONSTRATION THRESHOLDS\nconst int LOW_LIMIT = 900;\nconst int HIGH_LIMIT = 1600;\n\n// SENSOR VARIABLES\nint uvValue = 0;\n\nString uvStatus;\nString warningMessage;\n\n// BUZZER VARIABLES\nunsigned long previousBeep = 0;\nbool buzzerState = false;\n\n// =====================================\n// SETUP\n// =====================================\n\nvoid setup() {\n\n  Serial.begin(115200);\n\n  pinMode(RED_LED, OUTPUT);\n  pinMode(YELLOW_LED, OUTPUT);\n  pinMode(GREEN_LED, OUTPUT);\n  pinMode(BUZZER, OUTPUT);\n\n  analogReadResolution(12);\n\n  Wire.begin(21, 22);\n\n  // OLED INITIALIZATION\n  if (!display.begin(\n    SSD1306_SWITCHCAPVCC,\n    OLED_ADDRESS)) {\n\n    Serial.println(\"OLED ERROR\");\n\n  } else {\n\n    display.clearDisplay();\n    display.setTextColor(SSD1306_WHITE);\n    display.setTextSize(1);\n\n    display.setCursor(15, 20);\n    display.println(\"SMART UV SENTINEL\");\n\n    display.setCursor(25, 40);\n    display.println(\"System Ready\");\n\n    display.display();\n  }\n\n  allOutputsOff();\n\n  Serial.println(\"========================\");\n  Serial.println(\"   SMART UV SENTINEL\");\n  Serial.println(\"   SYSTEM STARTED\");\n  Serial.println(\"========================\");\n\n  delay(1500);\n}\n\n// =====================================\n// TURN OFF ALL OUTPUTS\n// =====================================\n\nvoid allOutputsOff() {\n\n  digitalWrite(RED_LED, LOW);\n  digitalWrite(YELLOW_LED, LOW);\n  digitalWrite(GREEN_LED, LOW);\n\n  digitalWrite(BUZZER, LOW);\n}\n\n// =====================================\n// READ UV SENSOR\n// =====================================\n\nvoid readSensor() {\n\n  long total = 0;\n\n  for (int i = 0; i < 10; i++) {\n\n    total += analogRead(UV_SENSOR);\n    delay(5);\n  }\n\n  uvValue = total / 10;\n}\n\n// =====================================\n// UV LEVEL DETECTION\n// =====================================\n\nvoid detectUVLevel() {\n\n  if (uvValue < LOW_LIMIT) {\n\n    uvStatus = \"LOW\";\n    warningMessage = \"UV LEVEL SAFE\";\n\n  }\n\n  else if (uvValue < HIGH_LIMIT) {\n\n    uvStatus = \"MODERATE\";\n    warningMessage = \"TAKE PRECAUTIONS\";\n\n  }\n\n  else {\n\n    uvStatus = \"HIGH\";\n    warningMessage = \"PEAK DANGER!\";\n\n  }\n}\n\n// =====================================\n// AUTOMATIC LED WARNING SYSTEM\n// =====================================\n\nvoid controlLEDs() {\n\n  // Turn OFF all LEDs first\n\n  digitalWrite(RED_LED, LOW);\n  digitalWrite(YELLOW_LED, LOW);\n  digitalWrite(GREEN_LED, LOW);\n\n  // LOW UV = GREEN\n\n  if (uvValue < LOW_LIMIT) {\n\n    digitalWrite(GREEN_LED, HIGH);\n\n  }\n\n  // MODERATE UV = YELLOW\n\n  else if (uvValue < HIGH_LIMIT) {\n\n    digitalWrite(YELLOW_LED, HIGH);\n\n  }\n\n  // HIGH UV = RED\n\n  else {\n\n    digitalWrite(RED_LED, HIGH);\n\n  }\n}\n\n// =====================================\n// BUZZER WARNING SYSTEM\n// ACTIVE BUZZER\n// =====================================\n\nvoid controlBuzzer() {\n\n  unsigned long currentTime = millis();\n\n  int interval;\n  int duration;\n\n  if (uvStatus == \"LOW\") {\n\n    buzzerState = false;\n    digitalWrite(BUZZER, LOW);\n    return;\n\n  }\n\n  else if (uvStatus == \"MODERATE\") {\n\n    interval = 1500;\n    duration = 150;\n\n  }\n\n  else {\n\n    interval = 600;\n    duration = 300;\n\n  }\n\n  unsigned long waitTime =\n    buzzerState ? duration : interval;\n\n  if (currentTime - previousBeep >= waitTime) {\n\n    previousBeep = currentTime;\n\n    buzzerState = !buzzerState;\n\n    digitalWrite(\n      BUZZER,\n      buzzerState ? HIGH : LOW\n    );\n\n  }\n}\n\n// =====================================\n// OLED DISPLAY\n// =====================================\n\nvoid updateDisplay() {\n\n  display.clearDisplay();\n\n  display.setTextColor(SSD1306_WHITE);\n  display.setTextSize(1);\n\n  display.setCursor(10, 0);\n  display.println(\"SMART UV SENTINEL\");\n\n  display.drawLine(\n    0, 12, 127, 12, SSD1306_WHITE\n  );\n\n  display.setCursor(0, 20);\n  display.print(\"UV ADC: \");\n  display.println(uvValue);\n\n  display.setCursor(0, 33);\n  display.print(\"UV LEVEL: \");\n  display.println(uvStatus);\n\n  display.setCursor(0, 47);\n  display.println(warningMessage);\n\n  display.display();\n}\n\n// =====================================\n// SERIAL MONITOR\n// =====================================\n\nvoid printReadings() {\n\n  Serial.println(\"------------------------\");\n\n  Serial.print(\"UV SENSOR: \");\n  Serial.println(uvValue);\n\n  Serial.print(\"UV LEVEL: \");\n  Serial.println(uvStatus);\n\n  Serial.print(\"STATUS: \");\n  Serial.println(warningMessage);\n\n  Serial.println(\"------------------------\");\n}\n\n// =====================================\n// MAIN LOOP\n// =====================================\n\nvoid loop() {\n\n  readSensor();\n\n  detectUVLevel();\n\n  controlLEDs();\n\n  controlBuzzer();\n\n  updateDisplay();\n\n  printReadings();\n\n  delay(100);\n}\n"
+      },
+      "main": "sketch.ino"
+    }
+  }
+}
